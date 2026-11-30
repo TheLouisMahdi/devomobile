@@ -1,3 +1,4 @@
+/*! Copyright © 2026 Fartak Control. All rights reserved. */
 'use strict';
 const TYPES=['TD','ANSI EI','ANSI VI','ANSI I','ANSI STI','ANSI STEI','ANSI LTEI','ANSI LTVI','ANSI LTI','IEC EI','IEC VI','IEC I','IEC LTI'];
 const COEFF=[null,[6.407,.025,2],[2.855,.0712,2],[.0086,.0185,.02],[.00172,.0037,.02],[1.281,.005,2],[64.07,.25,2],[28.55,.712,2],[.086,.185,.02],[80,0,2],[13.5,0,1],[.14,0,.02],[120,0,1]];

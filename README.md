@@ -47,3 +47,7 @@ Both downloads are standalone HTML files. Open the file in a browser to use it o
 ## Company
 
 devomobile is a Fartak Control product. The curves and trip times are calculated protection characteristics. Verify physical breaker operation separately through equipment testing.
+
+## License
+
+Copyright © 2026 Fartak Control. All rights reserved. devomobile is proprietary commercial software. See the [LICENSE](LICENSE) for the terms of authorized use.
