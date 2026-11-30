@@ -1,12 +1,21 @@
-# devomobile
+<p align="center">
+  <img src="assets/logo.png" width="64" alt="Fartak Control logo">
+</p>
 
-devomobile is a browser-based tool for visualizing protection curves and calculating trip times for Fartak Control protection systems.
+<h1 align="center">devomobile</h1>
 
-## Download
+<p align="center">
+  Browser-based protection curve visualization and trip-time calculation for Fartak Control systems.
+</p>
+
+<p align="center">
+  <strong><a href="https://thelouismahdi.github.io/devomobile/">Open the online edition on GitHub Pages</a></strong>
+</p>
+
+## Offline downloads
 
 - [Download Mobile Edition](https://github.com/TheLouisMahdi/devomobile/releases/download/v1.0.0/devomobile-mobile.html)
 - [Download Windows Edition](https://github.com/TheLouisMahdi/devomobile/releases/download/v1.0.0/devomobile-windows.html)
-- [Open the web edition](https://thelouismahdi.github.io/devomobile/)
 
 Both downloads are standalone HTML files. Open the file in a browser to use it offline, with no installation.
 
@@ -26,6 +35,14 @@ Both downloads are standalone HTML files. Open the file in a browser to use it o
 3. Select an element and choose its TCC type when the selector is available. Enable the element to plot its curve.
 4. Enter the protection settings and a test current in amperes.
 5. Review the calculated trip time and the plotted curve.
+
+## Preview
+
+<p align="center">
+  <a href="https://thelouismahdi.github.io/devomobile/">
+    <img src="assets/preview.png" width="780" alt="devomobile in its Graphite theme, showing example phase overcurrent curves and calculated trip times">
+  </a>
+</p>
 
 ## Company
 
